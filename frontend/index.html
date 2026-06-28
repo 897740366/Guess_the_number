@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>猜数字游戏</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>猜数字游戏</h1>
+      <p class="subtitle">在 1 到 100 之间猜一个整数，你有 10 次机会。</p>
+    </header>
+
+    <section class="panel">
+      <div class="status-bar">
+        <span id="range-info">范围：1 - 100</span>
+        <span id="attempts-info">剩余次数：-</span>
+      </div>
+
+      <div class="controls">
+        <button id="start-btn" type="button">开始新游戏</button>
+        <div class="guess-row">
+          <input
+            id="guess-input"
+            type="number"
+            min="1"
+            max="100"
+            placeholder="输入你的猜测"
+            disabled
+          >
+          <button id="guess-btn" type="button" disabled>提交猜测</button>
+        </div>
+      </div>
+
+      <div id="feedback" class="feedback hidden" role="status"></div>
+
+      <section class="history">
+        <h2>猜测历史</h2>
+        <ul id="history-list"></ul>
+      </section>
+    </section>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
